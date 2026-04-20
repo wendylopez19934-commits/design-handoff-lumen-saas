@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Read(//Users/super-cc/.config/**)",
+      "Read(//Users/super-cc/**)",
+      "Bash(gh --version)",
+      "Bash(brew --version)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(/opt/homebrew/bin/brew --version)",
+      "Bash(/usr/local/bin/brew --version)",
+      "Bash(/opt/homebrew/bin/brew install *)",
+      "Bash(/opt/homebrew/bin/gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.email=wendylopez19934-commits@users.noreply.github.com -c user.name=wendylopez19934-commits commit -m \"Initial commit\")"
+    ]
+  }
+}
